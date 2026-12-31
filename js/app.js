@@ -3086,8 +3086,3 @@ renderHome();
 restoreRun(lastRun);
 setTimeout(checkBackup,1500);
 setTimeout(setupPwa,500);
-if(!store.onboarded&&!Object.keys(store.log).length){
-  store.onboarded=true;
-  save();
-  openIntro();
-}
